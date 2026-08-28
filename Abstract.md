@@ -1,0 +1,1 @@
+HomeBase is an app tailored to roommates (specifically college students) to help with time management, organization, and communication. The app will include a shared calendar, location tracking, chore checklists, bill splitting, and a shared communication chat. HomeBase will make collaborative living easier.
