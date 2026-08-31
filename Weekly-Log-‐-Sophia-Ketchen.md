@@ -4,4 +4,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/24/26  | brainstormed ideas, proposed to teammates, elaborated and expanded idea  | OC | 40 |
 |1| 8/26/26  | talked to other classmates about ideas | OC | 20 |
 |1| 8/28/26  | team meeting in class, got Git setup, sample logo / app theme | IC | 50 |
-
+|1| 8/31/26  | team meeting in class, worked on project management / communication standards | IC | 25 |
