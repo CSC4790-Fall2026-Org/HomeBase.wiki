@@ -4,6 +4,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/24/26  | brainstormed ideas, proposed to teammates, elaborated and expanded idea  | OC | 40 |
 |1| 8/26/26  | talked to other classmates about ideas | OC | 20 |
 |1| 8/28/26  | team meeting in class, got Git setup, sample logo / app theme | IC | 50 |
-|1| 8/31/26  | team meeting in class, worked on project management / user stories | IC | 25 |
-|1| 9/1/26  | researched how to better use Git collaboratively (did not have a group in Software Engineering) | OC | 30 |
+|2| 8/31/26  | team meeting in class, worked on project management / user stories | IC | 25 |
+|2| 9/1/26  | researched how to better use Git collaboratively (did not have a group in Software Engineering) | OC | 30 |
 
