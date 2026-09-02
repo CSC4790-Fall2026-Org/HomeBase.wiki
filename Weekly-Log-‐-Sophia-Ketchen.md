@@ -7,5 +7,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 8/31/26  | team meeting in class, worked on project management / user stories | IC | 25 |
 |2| 9/1/26  | researched how to better use Git collaboratively (did not have a group in Software Engineering) | OC | 30 |
 |2| 9/2/26  | worked on kanban board and added all release 1 tasks | IC | 50 |
+|2| 9/2/26  | talked to stakeholders and added their perspectives to wiki | OC | 20 |
+
 
 
