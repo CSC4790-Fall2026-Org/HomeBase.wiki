@@ -1,0 +1,13 @@
+Interview 1 - Roommates should be able to see classes, club meetings, leaving for weekends, having people come visit for weekends, grocery shopping days. HomeBase should suggest times when everyone’s available and users should definitely be able to send photos, links, and files. Pinned messages are important too and chores can be assigned and rotated weekly between roommates. Users should be able to split bills and assign different amounts and track who has paid and receive reminders for unpaid bills. The 3 most important features are showing whoever is home/an im home button for the night, cleaning/chores schedule, and paying bills. 
+
+
+Interview 2 - Users should check when they do their own chores. There should be one group chat and an “admin” (first user) who invites / controls the group. Photo sharing is also an important aspect. 
+
+
+Interview 3 - The biggest problems are keeping track of chores, splitting and remembering bills, coordinating schedules, and communicating about household responsibilities. A lot of this information is currently scattered across texts, Venmo, calendars, and notes. The initial target should be college students and young professionals living with roommates. The app could eventually expand to couples and families.
+The first version should focus on: 
+Shared chores/to-do lists
+Bill splitting and payment tracking
+Shared household calendar
+Group chat could also be included if development time allows.
+
