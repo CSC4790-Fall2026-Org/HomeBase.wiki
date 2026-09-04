@@ -13,3 +13,6 @@ Group chat could also be included if development time allows.
 
 
 Interview 4 - The 3 most appealing features of the app are the chore checklist, bill splitting, and shared calendar. The tracking and communication are easy to do on other platforms, but those three features are difficult to manage over text. An app built to support this would be helpful for communication and making sure everyone is on the same page. I think essential features include chore tracking and bill paying, while the chat and shared calendar are nice to haves. I would consider the app successful if it is easy to use and free.
+
+
+Interview 5 - Chore checklist, bill splitting, shared calendar are the most important features to me. HomeBase should sole bill splitting better than anything else. I think bill splitting and chore checklist are essential, shared calendar would be nice-to-have. I would consider the app successful if it is just as user friendly as excel, or even more so.
