@@ -7,7 +7,7 @@ Examples of generative AI include, but are not limited to, ChatGPT, Gemini, Clau
 University AI Guidelines for students are available at this link: https://www.villanova.edu/university/ai/students.html.
 
 AI guidelines by type of artifact:
-• Project - Senior projects may integrate with generative AI using vendor APIs to create AI-infused
+* Project - Senior projects may integrate with generative AI using vendor APIs to create AI-infused
 applications, and may conduct AI-related research supervised by a faculty member.
 • Code/Tests/Data - Gen AI may be used for limited assistance with code, configuration, debugging, unit
 tests, and sample data. However, you are responsible for making sure it executes correctly. You
