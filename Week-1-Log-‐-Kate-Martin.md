@@ -8,8 +8,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|1| 8/31/26  | created user stories and add to kanban board  | IC  | 25  |
-|1| 9/01/26  |  | OC | 0 |
-|1| 9/02/26  | came up with team ground rules, met with buddy team and gave and received feedback, implemented their feedback, identified 360 of users/stakeholders, identified shallow trenches | IC| 50 |
-|1| 9/03/26  | Interviewed my own roommates about what they would like to see for the app. Also interviewed my brother at Notre Dame to get a wider perspective. | OC| 60 |
+|2| 8/31/26  | created user stories and add to kanban board  | IC  | 25  |
+|2| 9/01/26  |  | OC | 0 |
+|2| 9/02/26  | came up with team ground rules, met with buddy team and gave and received feedback, implemented their feedback, identified 360 of users/stakeholders, identified shallow trenches | IC| 50 |
+|2| 9/03/26  | Interviewed my own roommates about what they would like to see for the app. Also interviewed my brother at Notre Dame to get a wider perspective. | OC| 60 |
 |2| 9/04/26 | completed weekly log, added notes from interviews, sprint 3 planning  | IC  | 50 |
