@@ -1,6 +1,15 @@
+Week 1 Log
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |1| 8/24/26  | Created team  | IC  | 10  |
 |1| 8/24/26  | Brainstorming Ideas  | IC | 60 |
 |1| 8/26/26  | Finalized idea | IC| 10 |
 |1| 8/28/26  | Met with team and continued to build on idea| IC| 50 |
+
+Week 2 Log
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|2| 8/31/26  | Created Kanban board and started to create user stories  | IC  | 25  |
+|2| 9/2/26  | Created our ground rules, met with Buddy Team and edited the abstract based on their feedback, researched competitors, added Release 1 tasks to the Kanban Board, linked the team to our repository and projects | IC | 50 |
+|2| 9/3/26  | Interviewed stakeholders (roommates)  | OC| 30 |
+|2| 9/4/26  | Discussed scope and added it to wiki, Estimated user stores and added them to issues, added Sprint 3 tasks to kanban board | OC| 50 |
