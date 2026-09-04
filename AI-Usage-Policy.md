@@ -4,7 +4,8 @@ violation. Students are responsible for any errors produced by AI assistance. Wh
 prompts and the AI’s responses must be submitted with each release demo. Use the AI vendor’s built-in
 tools to maintain a record of your interactions, and then submit a link to it with your demo artifacts.
 Examples of generative AI include, but are not limited to, ChatGPT, Gemini, Claude, DeepSeek, and Copilot.
-University AI Guidelines for students are available at this link.
+University AI Guidelines for students are available at this link: https://www.villanova.edu/university/ai/students.html.
+
 AI guidelines by type of artifact:
 • Project - Senior projects may integrate with generative AI using vendor APIs to create AI-infused
 applications, and may conduct AI-related research supervised by a faculty member.
