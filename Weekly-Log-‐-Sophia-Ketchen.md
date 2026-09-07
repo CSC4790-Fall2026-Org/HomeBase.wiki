@@ -16,3 +16,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 
 
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|3| 9/7/26  | organized to-do list for release 1, planned out upcoming weeks work | OC | 20 |
