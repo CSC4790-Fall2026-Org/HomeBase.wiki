@@ -1,3 +1,5 @@
+Feasibility: Most of our stakeholder interviews reaffirmed which features we believe are most appealing. Our priority will be the shared calendar and notes section. The more complex aspects, like location tracking, might not be feasible in this semester. 
+
 Interview 1 - Roommates should be able to see classes, club meetings, leaving for weekends, having people come visit for weekends, grocery shopping days. HomeBase should suggest times when everyone’s available and users should definitely be able to send photos, links, and files. Pinned messages are important too and chores can be assigned and rotated weekly between roommates. Users should be able to split bills and assign different amounts and track who has paid and receive reminders for unpaid bills. The 3 most important features are showing whoever is home/an im home button for the night, cleaning/chores schedule, and paying bills. 
 
 
