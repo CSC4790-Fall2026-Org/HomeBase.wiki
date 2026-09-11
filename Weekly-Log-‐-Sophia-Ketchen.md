@@ -20,4 +20,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |3| 9/7/26  | organized to-do list for release 1, planned out upcoming weeks work | OC | 20 |
 |3| 9/9/26  | completed the last of release 1 tasks, burndown, tech stack, wiki  | IC | 50 |
+|3| 9/11/26  | made sketches, started slides, started getting environment setup  | IC | 50 |
+
 
