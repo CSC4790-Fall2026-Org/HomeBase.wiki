@@ -18,4 +18,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |3| 9/9/26  | Finalized tech stack and made wiki, created burn down chart  | IC  | 50  |
 |3| 9/11/26  |  Creating Demo 1 Slideshow, discussed layout of app, posted system structure and app design on wiki, set up environment and downloaded all necessary technology (set up app on expo go)| IC | 50 |
-|3| 9/13/26  | Finised Demo 1 slides, began to discuss development of app | OC| 120 |
+|3| 9/13/26  | Finished Demo 1 slides, finished setting up environment, began to discuss development of app | OC| 120 |
