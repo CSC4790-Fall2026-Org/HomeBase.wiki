@@ -13,3 +13,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/2/26  | Created our ground rules, met with Buddy Team and edited the abstract based on their feedback, researched competitors, added Release 1 tasks to the Kanban Board, linked the team to our repository and projects | IC | 50 |
 |2| 9/3/26  | Interviewed stakeholders (roommates)  | OC| 30 |
 |2| 9/4/26  | Discussed scope and added it to wiki, Estimated user stores and added them to issues, added Sprint 3 tasks to kanban board | OC| 50 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|3| 9/9/26  | Finalized tech stack and made wiki, created burn down chart  | IC  | 50  |
+|3| 9/11/26  |  Creating Demo 1 Slideshow, discussed layout of app, posted system structure and app design on wiki, set up environment and downloaded all necessary technology (set up app on expo go)| IC | 50 |
+|3| 9/13/26  | Finised Demo 1 slides, began to discuss development of app | OC| 120 |
