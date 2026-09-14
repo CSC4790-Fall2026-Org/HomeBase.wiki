@@ -14,6 +14,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/11/26  | made sketches, started slides, started getting environment setup  | IC | 50 |
 |3| 9/12/26  | worked on slides and planned presentation  | OC | 20 |
 |3| 9/13/26  | met with team to prepare for release 1 demo  | OC | 150 |
+|3| 9/14/26  | practiced presentation and script  | OC | 20 |
+
 
 
 
