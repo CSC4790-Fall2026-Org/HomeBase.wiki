@@ -1,0 +1,2 @@
+What went well in Release 1? - Communication, delegating tasks, and being productive during class time.
+What could be improved for Release 2? - Spend more time outside of class. Especially since we are starting to code, we will have to spend more time out of class. 
