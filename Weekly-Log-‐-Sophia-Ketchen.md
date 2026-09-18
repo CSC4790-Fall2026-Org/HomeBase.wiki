@@ -16,6 +16,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/13/26  | met with team to prepare for release 1 demo  | OC | 150 |
 |3| 9/14/26  | practiced presentation and script  | OC | 20 |
 |4| 9/16/26  | planned out next steps, got all ready to code, discussed coding process  | IC | 50 |
+|4| 9/18/26  | discussed coding plan and how we would divide work, started coding more  | IC | 50 |
+
 
 
 
