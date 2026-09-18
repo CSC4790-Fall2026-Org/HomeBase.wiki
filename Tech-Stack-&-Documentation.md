@@ -1,7 +1,7 @@
 Tentative Tech Stack:
 
 * Mobile app - React Native + Expo
-* Language - Python
+* Language - JavaScript
 * IDE - IntelliJ/VS Code
 * Backend - Firebase
 * Database - Cloud Firestore 
