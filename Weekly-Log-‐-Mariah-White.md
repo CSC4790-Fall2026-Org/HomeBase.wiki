@@ -20,3 +20,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/9/26  | Finalized tech stack and made wiki, created burn down chart  | IC  | 50  |
 |3| 9/11/26  |  Creating Demo 1 Slideshow, discussed layout of app, posted system structure and app design on wiki, set up environment and downloaded all necessary technology (set up app on expo go)| IC | 50 |
 |3| 9/13/26  | Finished Demo 1 slides, finished setting up environment, began to discuss development of app | OC| 150 |
+
+Week 4 Log 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/16/26  | Release 1 Retrospective, figures out my github/intelliJ issues | IC | 50 |
+|4| 9/16/26  | Figured out my github/intelliJ issues (updated node) | OC| 120 |
+|4| 9/18/26  | Added Release 2 tasks to kan ban board, wrote code for the app (made the different pages and set up firebase) | IC| 50 |
+|4| 9/20/26  | Wrote code for the app (firebase, shared grocery list) | OC| 120 |
