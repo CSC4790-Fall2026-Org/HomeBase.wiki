@@ -17,6 +17,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/14/26  | practiced presentation and script  | OC | 20 |
 |4| 9/16/26  | planned out next steps, got all ready to code, discussed coding process  | IC | 50 |
 |4| 9/18/26  | discussed coding plan and how we would divide work, started coding more  | IC | 50 |
+|4| 9/20/26  | worked on fixing all of the bugs, got the sign in page to work using firebase  | OC | 90 |
+
 
 
 
