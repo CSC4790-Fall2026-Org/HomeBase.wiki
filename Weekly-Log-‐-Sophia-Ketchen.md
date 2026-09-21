@@ -18,6 +18,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/16/26  | planned out next steps, got all ready to code, discussed coding process  | IC | 50 |
 |4| 9/18/26  | discussed coding plan and how we would divide work, started coding more  | IC | 50 |
 |4| 9/20/26  | worked on fixing all of the bugs, got the sign in page to work using firebase  | OC | 90 |
+|4| 9/20/26  | met with team, discussed issues we were each seeing, designated responsibilities for different sections of the app and began working on our individual components | OC | 120 |
 
 
 
