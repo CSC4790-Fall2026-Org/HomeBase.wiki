@@ -20,7 +20,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/20/26  | worked on fixing all of the bugs, got the sign in page to work using firebase  | OC | 90 |
 |4| 9/20/26  | met with team, discussed issues we were each seeing, designated responsibilities for different sections of the app and began working on our individual components | OC | 120 |
 |4| 9/21/26  | continued to work on code and the UI / navigation | IC | 50 |
-|4| 9/21/26  | connected sign-in to homepage, added pages for each of our components, added code to join household | OC | 30 |
+|4| 9/21/26  | connected sign-in to homepage, added pages for each of our components, added code to join household | OC | 60 |
 
 
 
