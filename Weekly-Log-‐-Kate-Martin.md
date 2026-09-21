@@ -23,3 +23,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/11/26 | created slide show and began adding content, set up dev environment, worked on weekly log, sprint 4 planning | IC  | 50 |
 |3| 9/12/26 | | OC  | 50 |
 |3| 9/13/26 | finished demo slides, practiced demo, began discussing dev plan and sprint 4 | OC  | 150 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/14/26 | Gave demo presentation | IC | 5  |
+|4| 9/15/26  | set up dev environment, cloned repository | OC | 45 |
+|4| 9/16/26  | began making test commits, adding pages for calendar and shared notes, confirming that we can see changes made by others| IC| 50 |
+|4| 9/17/26  | began working in expo environment and testing local changes, getting familiar with platform | OC| 60 |
+|4| 9/18/26 | confirmed pushing and pulling with team members, pushed some changes and worked on troubleshooting local issues | IC  | 45 |
+|4| 9/20/26 | met with team, discussed issues we were each seeing, designated responsibilities for different sections of the app and began working on our individual components | OC  | 120 |
