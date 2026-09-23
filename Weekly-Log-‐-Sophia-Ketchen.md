@@ -19,10 +19,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/18/26  | discussed coding plan and how we would divide work, started coding more  | IC | 50 |
 |4| 9/20/26  | worked on fixing all of the bugs, got the sign in page to work using firebase  | OC | 90 |
 |4| 9/20/26  | met with team, discussed issues we were each seeing, designated responsibilities for different sections of the app and began working on our individual components | OC | 120 |
-|4| 9/21/26  | continued to work on code and the UI / navigation | IC | 50 |
-|4| 9/21/26  | connected sign-in to homepage, added pages for each of our components, added code to join household | OC | 60 |
-|4| 9/23/26  | polished homepage, added shared grocery and notes apps, updated firebase permissions | IC | 50 |
-|4| 9/23/26  | added group chat and updated firebase accordingly | OC | 60 |
+|5| 9/21/26  | continued to work on code and the UI / navigation | IC | 50 |
+|5| 9/21/26  | connected sign-in to homepage, added pages for each of our components, added code to join household | OC | 60 |
+|5| 9/23/26  | polished homepage, added shared grocery and notes apps, updated firebase permissions | IC | 50 |
+|5| 9/23/26  | added group chat and updated firebase accordingly | OC | 60 |
 
 
 
