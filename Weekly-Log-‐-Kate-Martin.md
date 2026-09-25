@@ -32,3 +32,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/17/26  | began working in expo environment and testing local changes, getting familiar with platform | OC| 60 |
 |4| 9/18/26 | confirmed pushing and pulling with team members, pushed some changes and worked on troubleshooting local issues | IC  | 45 |
 |4| 9/20/26 | met with team, discussed issues we were each seeing, designated responsibilities for different sections of the app and began working on our individual components | OC  | 120 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/21/26 | Worked with group in class on getting database set up and login feature working, discussed flow we want our app to have| IC | 50  |
+|4| 9/22/26  | Began working on calendar page, researched Google Calendar API implementation and added demo feature that allows users to connect their personal Google Calendar | OC | 120 |
+|4| 9/24/26  | updated sprint log | OC| 15 |
+|4| 9/25/26 | Made progress on calendar page, several pushes to git, updating page so that it reflects actual members of household | IC | 50 |
+
