@@ -23,7 +23,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/21/26  | connected sign-in to homepage, added pages for each of our components, added code to join household | OC | 60 |
 |5| 9/23/26  | polished homepage, added shared grocery and notes apps, updated firebase permissions | IC | 50 |
 |5| 9/23/26  | added group chat and updated firebase accordingly | OC | 60 |
-|5| 9/25/26  | worked on debugging | IC | 50 |
+|5| 9/25/26  | worked on debugging and added entire chores page | IC | 50 |
 
 
 
