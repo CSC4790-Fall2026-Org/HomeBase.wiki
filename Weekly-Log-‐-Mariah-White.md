@@ -28,3 +28,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/16/26  | Figured out my github/intelliJ issues (updated node) | OC| 120 |
 |4| 9/18/26  | Added Release 2 tasks to kan ban board, wrote code for the app (made the different pages and set up firebase) | IC| 50 |
 |4| 9/20/26  | Wrote code for the app (firebase, shared grocery list) | OC| 120 |
+
+Week 5 Log 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|5| 9/21/26  | Went over Release 1 Demo feedback and made edits where necessary; worked on Firebase login and navigating to the home page | IC | 50 |
+|5| 9/21/26  | Made shared grocery list feature | OC| 30 |
+|5| 9/23/26  | Added note feature to app | IC| 50 |
+|5| 9/27/26  | Worked on fixing my Expo Go and worked on app | OC| 100 |
