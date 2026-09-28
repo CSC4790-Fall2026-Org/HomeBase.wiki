@@ -35,8 +35,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|4| 9/21/26 | Worked with group in class on getting database set up and login feature working, discussed flow we want our app to have| IC | 50  |
-|4| 9/22/26  | Began working on calendar page, researched Google Calendar API implementation and added demo feature that allows users to connect their personal Google Calendar | OC | 120 |
-|4| 9/24/26  | updated sprint log | OC| 15 |
-|4| 9/25/26 | Made progress on calendar page, several pushes to git, updating page so that it reflects actual members of household | IC | 50 |
+|5| 9/21/26 | Worked with group in class on getting database set up and login feature working, discussed flow we want our app to have| IC | 50  |
+|5| 9/22/26  | Began working on calendar page, researched Google Calendar API implementation and added demo feature that allows users to connect their personal Google Calendar | OC | 120 |
+|5| 9/24/26  | updated sprint log | OC| 15 |
+|5| 9/25/26 | Made progress on calendar page, several pushes to git, updating page so that it reflects actual members of household | IC | 50 |
 
