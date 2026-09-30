@@ -1,0 +1,3 @@
+- Setting up the environment (took some time and had some issues)
+- Calendar API (may use a generic calendar API instead of Google Calendar)
+- Typical code errors that had to be resolved
