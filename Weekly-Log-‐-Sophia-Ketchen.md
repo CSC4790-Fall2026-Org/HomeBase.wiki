@@ -24,7 +24,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/23/26  | polished homepage, added shared grocery and notes apps, updated firebase permissions | IC | 50 |
 |5| 9/23/26  | added group chat and updated firebase accordingly | OC | 60 |
 |5| 9/25/26  | worked on debugging and added entire chores page | IC | 50 |
-|5| 9/28/26  | began R2 presentation demo, met with buddy team | IC | 50 |
+|6| 9/28/26  | began R2 presentation demo, met with buddy team | IC | 50 |
+|6| 9/30/26  | added progress pics to wiki, worked on marketecture | IC | 50 |
 
 
 
