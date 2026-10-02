@@ -40,6 +40,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 Week 6 Log 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|6| 9/28/26  | Resolved xpo go issues (Wifi issues), Worked on Release 2 Demo Slides, Updated our systems structure | IC | 50 |
-|6| 9/30/26  | Created marketectnure | IC| 50 |
+|6| 9/28/26  | Resolved expo go issues (Wifi issues), Worked on Release 2 Demo Slides, Updated our systems structure | IC | 50 |
+|6| 9/30/26  | Created marketecture | IC| 50 |
 |6| 10/2/26  | Worked on Release 2 demo  | IC| 50 |
