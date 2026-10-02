@@ -36,3 +36,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/21/26  | Made shared grocery list feature | OC| 30 |
 |5| 9/23/26  | Added note feature to app | IC| 50 |
 |5| 9/27/26  | Worked on fixing my Expo Go and worked on app | OC| 100 |
+
+Week 6 Log 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|6| 9/28/26  | Resolved xpo go issues (Wifi issues), Worked on Release 2 Demo Slides, Updated our systems structure | IC | 50 |
+|6| 9/30/26  | Created marketectnure | IC| 50 |
+|6| 10/2/26  | Worked on Release 2 demo  | IC| 50 |
