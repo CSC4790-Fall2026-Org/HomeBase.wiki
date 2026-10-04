@@ -40,3 +40,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/24/26  | updated sprint log | OC| 15 |
 |5| 9/25/26 | Made progress on calendar page, several pushes to git, updating page so that it reflects actual members of household | IC | 50 |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|6| 9/28/26 | Showed figma mockup and app progress to partner team, began working on slides for release 2 demo | IC | 50 |
+|6| 9/30/26  | Worked on markatecture in Figma and submitted revision, worked on slides, | IC| 50 |
+|6| 10/01/26  | worked on implementing API, researched how to do so using expo go | OC| 120 |
+|6| 10/02/26 | Pushed additional changes to clean up calendar page, discussed presentation | IC | 50 |
