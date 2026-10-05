@@ -27,6 +27,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/28/26  | began R2 presentation demo, met with buddy team | IC | 50 |
 |6| 9/30/26  | added progress pics to wiki, worked on marketecture | IC | 50 |
 |6| 10/2/26  | finished / polished R2 presentation and practiced talking points | IC | 50 |
+|6| 10/4/26  | worked on presentation scripts | OC | 30 |
 
 
 
