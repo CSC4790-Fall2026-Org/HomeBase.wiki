@@ -1,0 +1,2 @@
+What went well in Release 2? - Coding and making most of the app, splitting up tasks and workload evenly, being productive during class time, staying on track, and being very organized 
+What could be improved for Release 3? - Polish app: User Interface/Theme of app, calendar API
