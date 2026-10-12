@@ -46,3 +46,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/30/26  | Worked on markatecture in Figma and submitted revision, worked on slides, | IC| 50 |
 |6| 10/01/26  | worked on implementing API, researched how to do so using expo go | OC| 120 |
 |6| 10/02/26 | Pushed additional changes to clean up calendar page, discussed presentation | IC | 50 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|7| 10/05/26 | Gave release 2 demo and gave feedback to other teams | IC | 50 |
+|7| 10/07/26  | created and pushed shared expense page | IC| 50 |
