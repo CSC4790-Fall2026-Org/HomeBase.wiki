@@ -1,0 +1,2 @@
+- Shared Calendar - As of now, in the shared calendar feature, users cannot upload their Google Calendar. Currently, users can manually input their schedule. The Google Calendar API is not connected. 
+- Inconsistency of UI - Some of the features have the theme, while some do not. While this will be updated and the whole app will have one consistent feature, as of Release 2, it could be seen as a defect. 
