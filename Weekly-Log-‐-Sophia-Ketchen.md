@@ -29,7 +29,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/2/26  | finished / polished R2 presentation and practiced talking points | IC | 50 |
 |6| 10/4/26  | worked on presentation scripts | OC | 30 |
 |7| 10/7/26  | planed release 3, worked on UI | IC | 50 |
-
+|7| 10/7/26  | planed release 3, worked on UI | IC | 50 |
+|8| 10/19/26  | recoup of R2 points, organized for R3 | IC | 50 |
 
 
 
