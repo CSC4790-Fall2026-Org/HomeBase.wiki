@@ -33,6 +33,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/19/26  | recoup of R2 points, organized for R3 | IC | 50 |
 |8| 10/20/26  | researched more about calendar API and permissions in google console | OC | 45 |
 |8| 10/21/26  | continued calendar work and UI | IC | 50 |
+|8| 10/23/26  | finished up UI, planned Alpha testing | IC | 50 |
 
 
 
