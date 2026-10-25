@@ -43,3 +43,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/28/26  | Resolved expo go issues (Wifi issues), Worked on Release 2 Demo Slides, Updated our systems structure | IC | 50 |
 |6| 9/30/26  | Created marketecture | IC| 50 |
 |6| 10/2/26  | Worked on Release 2 demo  | IC| 50 |
+
+Week 8 Log
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|8| 10/7/26  | Release 2 Retrospective, adding the theme to the app | IC | 50 |
+|8| 10/19/26  | Add to wiki based on Release 2 feedback| IC| 50 |
+|8| 10/21/26  | Created directions for our Alpha Testers, added theme to features | IC| 50 |
+|8| 10/23/26  | Added theme to features | IC| 50 |
