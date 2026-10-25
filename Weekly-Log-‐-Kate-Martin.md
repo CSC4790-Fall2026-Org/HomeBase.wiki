@@ -51,3 +51,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |7| 10/05/26 | Gave release 2 demo and gave feedback to other teams | IC | 50 |
 |7| 10/07/26  | created and pushed shared expense page | IC| 50 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|8| 10/21/26 | Updated group chat with reaction and gif features | IC | 50 |
+|8| 10/23/26 | Discussed app UI and worked on improving features, made plan for our remaining tasks and the timeline of the end of project | IC | 50 |
+|8| 10/25/26 | Tested application with roommates, received and documented feedback about UX and potential improvements | OC | 120 |
