@@ -35,7 +35,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/21/26  | continued calendar work and UI | IC | 50 |
 |8| 10/23/26  | worked on up UI, planned Alpha testing | IC | 50 |
 |8| 10/23/26  | finished entire UI, working on calendar and successful first integrations | OC | 360 |
-
+|8| 10/25/26  | alpha testing and fixing critiques | OC | 90 |
 
 
 
