@@ -51,3 +51,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/19/26  | Add to wiki based on Release 2 feedback| IC| 50 |
 |8| 10/21/26  | Created directions for our Alpha Testers, added theme to features | IC| 50 |
 |8| 10/23/26  | Added theme to features | IC| 50 |
+
+Week 9 Log (Absent 10/28 and 10/30)
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|9| 10/26/26  | Demo to buddy team, Sprint 8 retrospective| IC | 50 |
