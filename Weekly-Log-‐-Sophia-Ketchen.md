@@ -38,6 +38,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/25/26  | alpha testing and fixing critiques | OC | 90 |
 |9| 10/25/26  | pivoted calendar idea to make more feasible with the google restrictions, working on final touches to code | IC | 50 |
 |9| 10/26/26  | got my computer working again, merged branches | OC | 60 |
+|9| 10/28/26  | worked on final planning and alpha test updates | IC | 50 |
 
 
 
