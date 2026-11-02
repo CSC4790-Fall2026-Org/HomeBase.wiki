@@ -57,3 +57,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/21/26 | Updated group chat with reaction and gif features | IC | 50 |
 |8| 10/23/26 | Discussed app UI and worked on improving features, made plan for our remaining tasks and the timeline of the end of project | IC | 50 |
 |8| 10/25/26 | Tested application with roommates, received and documented feedback about UX and potential improvements | OC | 120 |
+
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|9| 10/26/26 | Gave demo to buddy team, discussed plan for calendar and feedback we received, pushed code to amend calendar issues and make recurring events allowed | IC | 50 |
+|9| 10/28/26 | Implemented some UX fixes based on Alpha testing feedback, discussed plan for following week and distribution of workload | IC | 50 |
+
