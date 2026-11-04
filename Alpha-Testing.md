@@ -6,3 +6,6 @@ Kovas tested HomeBase and initially liked that the password was required to be 6
 Alpha Test 2: Lacey Laudadio and Grace Flynn
 
 Kate tested the app with her two roommates, Lacey and Grace and went through the process of creating a house, inviting other users, and having them explore the features. They stated that the app felt very user-friendly and intuitive. They liked that it felt fun to use, specifically the group chat page. They pointed out that they wished the calendar had a "reminders" feature, that made events not be specific to one user, and just a reminder for the whole house. We are fixing this by allowing users to chose which type of event they want to create. They also did not like that the calendar times were in military time, which we amended. They found difficulty creating an account because the keyboard blocked it, and Sophia fixed this issue so that users will not have this experience.
+
+Alpha Test 3: Holly Hanlon
+Mariah tested the app with one of her roommates, Holly and gave her the testing instructions. 
