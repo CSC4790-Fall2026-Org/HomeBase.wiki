@@ -40,6 +40,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/26/26  | got my computer working again, merged branches | OC | 60 |
 |9| 10/28/26  | worked on final planning and alpha test updates | IC | 50 |
 |10| 11/4/26  | started R3 presentation, worked on final code | IC | 50 |
+|10| 11/5/26  | made entire poster draft | OC | 90 |
 
 
 
