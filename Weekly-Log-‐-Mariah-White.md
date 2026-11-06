@@ -56,3 +56,10 @@ Week 9 Log (Absent 10/28 and 10/30)
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
 |9| 10/26/26  | Demo to buddy team, Sprint 8 retrospective| IC | 50 |
+
+Week 10 Log (Absent on 11/2)
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|10| 11/4/26  | Discuss poster ideas, work on Release 3 demo| IC | 50 |
+|10| 11/4/26  |Alpha testers | OC| 30 |
+|10| 11/6/26  | Work on poster, update abstract for poster, created QR code| IC| 50 |
