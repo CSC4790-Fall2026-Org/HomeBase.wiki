@@ -63,3 +63,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/26/26 | Gave demo to buddy team, discussed plan for calendar and feedback we received, pushed code to amend calendar issues and make recurring events allowed | IC | 50 |
 |9| 10/28/26 | Implemented some UX fixes based on Alpha testing feedback, discussed plan for following week and distribution of workload | IC | 50 |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|9| 11/4/26 | pushed code for calendar to address alpha testing feedback | IC | 50 |
+|9| 11/5/26 | conducting testing again with roommates and got their feedback on recent improvements | OC | 120 |
+|9| 11/6/26 | worked on improving abstract, putting all relevant info on poster board, fixing link generator on calendar | IC | 50 |
+
+
