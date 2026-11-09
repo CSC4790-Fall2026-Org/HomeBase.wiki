@@ -65,8 +65,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|9| 11/4/26 | pushed code for calendar to address alpha testing feedback | IC | 50 |
-|9| 11/5/26 | conducting testing again with roommates and got their feedback on recent improvements | OC | 120 |
-|9| 11/6/26 | worked on improving abstract, putting all relevant info on poster board, fixing link generator on calendar | IC | 50 |
+|10| 11/4/26 | pushed code for calendar to address alpha testing feedback | IC | 50 |
+|10| 11/5/26 | conducting testing again with roommates and got their feedback on recent improvements | OC | 120 |
+|10| 11/6/26 | worked on improving abstract, putting all relevant info on poster board, fixing link generator on calendar | IC | 50 |
 
 
