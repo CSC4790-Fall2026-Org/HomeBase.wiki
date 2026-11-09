@@ -3,7 +3,7 @@ Scenario | Expected Result |Pass/Fail | Add date | Add date |
 |Creating account| Add email and create password  |Pass |  |  |
 |Logging in| Log in successfully using email and password  | Pass | |  |
 |Creating House|Receiving code for house    |Pass | |  |
-|Adding to Google calendar| Add event successfully to shared calendar and be able to view roommates' schedule  |Pass  | |  |
+|Adding to calendar| Add event successfully to shared calendar and be able to view roommates' schedule  |Pass  | |  |
 |Adding note|Add note successfully   | Pass | |  |
 |Adding chores| Add chore including frequency, who does it  | Pass | |  |
 |Checking off chores| Mark chore as done  | Pass | |  |
