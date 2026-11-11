@@ -44,6 +44,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/6/26  | got Google Calendar link working, worked on poster more | IC | 50 |
 |10| 11/6/26  | finished code | OC | 30 |
 |11| 11/9/26  | worked on final poster additions and R3 slides | IC | 50 |
+|11| 11/11/26  | did more testing and R3 slides | IC | 50 |
 
 
 
