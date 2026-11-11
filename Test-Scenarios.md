@@ -1,6 +1,6 @@
 Scenario | Expected Result |Pass/Fail | Add date | Add date |
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|Creating account| Add email and create password  |Pass | 11/9/26 |11/11/26  |
+|Creating account| Add email and create password  |Pass | 11/9/26 |11/11/26  | 
 |Logging in| Log in successfully using email and password  | Pass | 11/9/26| 11/11/26 |
 |Creating House|Receiving code for house    |Pass |11/9/26 | 11/11/26 |
 |Adding to calendar| Add event successfully to shared calendar and be able to view roommates' schedule  |Pass  |11/9/26 |11/11/26  |
