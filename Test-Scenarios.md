@@ -11,6 +11,6 @@ Scenario | Expected Result |Pass/Fail | Add date | Add date |
 |React to message in group chat | See and be able to send reactions to roommates messages  | Pass |11/9/26 | 11/11/26 |
 |Adding expense| Add expense including who owes you money, for what, and how much  |Pass  | 11/9/26|11/11/26  |
 |Adding groceries to list| Be able to add items, delete items, and check off items when bought  |Pass  |11/9/26 | 11/11/26 |
-||   |  | |  |
+|Signing out| brings user back to sign in page  |Pass  |11/9/26 | 11/11/26 |
 
 We constantly tested these scenarios while creating the app. On 11/9/26 and 11/11/26, we went through and tested them again. 
