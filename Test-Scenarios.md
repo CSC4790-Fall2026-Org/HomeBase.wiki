@@ -13,4 +13,4 @@
 | Adding groceries to list | Be able to add items, delete items, and check off items when bought | Pass | Pass |
 | Signing out | Bring user back to sign-in page | Pass | Pass |
 
-We constantly tested these scenarios while creating the app. On 11/9/26 and 11/11/26 (finished app), we went through and tested them again together.
+We constantly tested these scenarios while creating the app. On 11/9/26 and 11/11/26 (after finishing the app), we reviewed and retested them together to document the tests.
