@@ -63,3 +63,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/4/26  | Discuss poster ideas, work on Release 3 demo| IC | 50 |
 |10| 11/4/26  |Alpha testers | OC| 30 |
 |10| 11/6/26  | Work on poster, update abstract for poster, created QR code| IC| 50 |
+
+Week 11 Log 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|11| 11/9/26  | Add to test scenarios chart, work on Release 3 demo, added known defects to kanban | IC | 50 |
+|11| 11/11/26  |Complete test scenarios chart, work on Release 3 demo | IC| 50 |
+|11| 11/13/26  |Alpha tests, Finish up Release 3 demo | OC| 50 |
