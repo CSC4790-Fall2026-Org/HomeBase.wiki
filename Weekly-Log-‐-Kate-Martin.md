@@ -69,4 +69,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/5/26 | conducting testing again with roommates and got their feedback on recent improvements | OC | 120 |
 |10| 11/6/26 | worked on improving abstract, putting all relevant info on poster board, fixing link generator on calendar | IC | 50 |
 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|11| 11/9/26 | published r3, worked on slides, specifically alpha testing result slide, gave release 3 demo | IC | 50 |
+|11| 11/11/26 | finalized demo 3 slides, worked on testing specific features, discussed plan for final presentation | IC | 50 |
+|11| 11/13/26 | met with alpha testers to get more feedback, finished up release 3 slides and demo recording | OC | 50 |
+
 
