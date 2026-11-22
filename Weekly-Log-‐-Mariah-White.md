@@ -70,3 +70,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/9/26  | Add to test scenarios chart, work on Release 3 demo, added known defects to kanban | IC | 50 |
 |11| 11/11/26  |Complete test scenarios chart, work on Release 3 demo | IC| 50 |
 |11| 11/13/26  |Alpha tests, Finish up Release 3 demo | OC| 50 |
+
+Week 12 Log 
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|12| 11/16/26  | Releade 3 Demo | IC | 50 |
+|12| 11/18/26  |Release 3 Demo | IC| 50 |
+|12| 11/20/26  |Worked on lightning talk and presentation slides | OC| 50 |
