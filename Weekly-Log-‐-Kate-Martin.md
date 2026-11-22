@@ -75,4 +75,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/11/26 | finalized demo 3 slides, worked on testing specific features, discussed plan for final presentation | IC | 50 |
 |11| 11/13/26 | met with alpha testers to get more feedback, finished up release 3 slides and demo recording | OC | 50 |
 
-
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|12| 11/16/26 | listened to presentations and wrote down feedback, presented our slides| IC | 50 |
+|12| 11/18/26 | listened to presentations and wrote down feedback | IC | 50 |
+|12| 11/20/26 | continued working on final slides and repository QR code | IC | 50 |
