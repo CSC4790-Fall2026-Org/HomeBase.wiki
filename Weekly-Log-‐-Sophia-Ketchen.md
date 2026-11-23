@@ -48,7 +48,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/13/26  | did more alpha tests with our final code | OC | 50 |
 |11| 11/15/26  | did final demo video and practiced presentation | OC | 90 |
 |11| 11/20/26  | worked on final slides, r3 retrospective, script | OC | 60 |
-
+|12| 11/23/26  | finished final slides and script | OC | 120 |
 
 
 
