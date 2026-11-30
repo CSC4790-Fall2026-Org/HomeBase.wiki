@@ -50,6 +50,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/20/26  | worked on final slides, R3 retrospective, script | OC | 60 |
 |12| 11/23/26  | finished final slides and script | OC | 120 |
 |12| 11/29/26  | finished final poster with R3 feedback | OC | 60 |
+|13| 11/30/26  | submitted everything due, worked on report and script | IC | 50 |
 
 
 
