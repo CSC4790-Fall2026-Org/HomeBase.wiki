@@ -1,2 +1,3 @@
 
-<img width="1343" height="1171" alt="Marketecture_ Mobile App Architecture" src="https://github.com/user-attachments/assets/798f4f07-7185-4d28-8f50-a85149a209db" />
+<img width="1341" height="1173" alt="image" src="https://github.com/user-attachments/assets/17346c60-ef42-4ae3-89f2-b2a88ef26867" />
+
