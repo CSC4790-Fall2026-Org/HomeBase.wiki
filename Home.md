@@ -80,3 +80,5 @@ _backtick”). You may want to include examples from section 8.1 below, if relev
 **User Interface**
 
 ![alt](url)
+<img width="1005" height="355" alt="Screenshot 2026-11-30 at 11 20 13 AM" src="https://github.com/user-attachments/assets/db74d3ab-a5aa-42ce-90cc-390f059d4349" />
+
