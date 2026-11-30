@@ -30,15 +30,13 @@ HomeBase is an app designed for college roommates to simplify time management, o
 
 **Requirements Analysis Artifact**
 
-Interviews with Stakeholders: https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Stakeholders-&-Feasibility
+[Interviews with Stakeholders](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Stakeholders-&-Feasibility)
 
 **3. Scope Adjustments**
 
 Over the course of creating Homebase, we tightened the scope and decided to not use the Google Calendar API as we thought the users may not want all of their events on the shared calendar. In exchange, we made the users be able to add recurring and one time events to the shared calendar. We also decided to not add a location feature to the app. On the shared calendar, it now will indicate if the roommate is home or away. 
 
-**4. Risks**
-
-https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Risk-Identification-and-Mitigation-Plans
+**4. [Risks](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Risk-Identification-and-Mitigation-Plans)**
 
 **5. Design**
 
@@ -46,15 +44,11 @@ https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Risk-Identification-and-Mi
 
 _New content – Provide a one-paragraph narrative to accompany your updated design diagram_
 
-**Design Diagram**
-
-https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Marketecture
+**[Design Diagram](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Marketecture)**
 
 **6. Implementation**
 
-**Development Environment**
-
-https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Tech-Stack-&-Documentation
+**[Development Environment](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Tech-Stack-&-Documentation)**
 
 **Implementation Challenges**
 
@@ -75,11 +69,9 @@ _backtick”). You may want to include examples from section 8.1 below, if relev
 
 **7. Testing**
 
-**Test Scenarios**
-[Link to the table of test scenarios from Release 3, and update with the current status (pass/fail).](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Test-Scenarios)
+**[Test Scenarios](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Test-Scenarios)**
 
-**Alpha Test Results**
-Link to the alpha test report from your Release 3 artifacts.
+**[Alpha Test Results](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Alpha-Testing)**
 
 **Known Issues**
 List any known issues (bugs) for the application by linking to the issue numbe
