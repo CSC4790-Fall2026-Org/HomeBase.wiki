@@ -79,6 +79,15 @@ _backtick”). You may want to include examples from section 8.1 below, if relev
 
 **User Interface**
 
-![alt](url)
 <img width="1005" height="355" alt="Screenshot 2026-11-30 at 11 20 13 AM" src="https://github.com/user-attachments/assets/db74d3ab-a5aa-42ce-90cc-390f059d4349" />
 
+**7. Testing**
+
+**Test Scenarios**
+[Link to the table of test scenarios from Release 3, and update with the current status (pass/fail).](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Test-Scenarios)
+
+**Alpha Test Results**
+Link to the alpha test report from your Release 3 artifacts.
+
+**Known Issues**
+List any known issues (bugs) for the application by linking to the issue numbe
