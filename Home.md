@@ -21,3 +21,38 @@ https://github.com/orgs/CSC4790-Fall2026-Org/projects/3
 **Final Demo Video – Link to OneDrive folder that contains your video**
 
 https://villanova-my.sharepoint.com/:v:/g/personal/sketchen_villanova_edu/IQCd5rUug2isRITwRfdOJAnKATQCytcvfcB6dvr0vM0GI6c?e=s0HpqY
+
+**2. Requirements**
+
+**Key User Stories**
+
+|User Stories | Status  |
+|As a roommate, I want to be able to see when my roommates will be in and out of the home| Met (Shallow Trench)  |
+|As a Homebase user, I want the app to have a simple layout, so that I can easily manage the app.| Met |
+|As a user, I want to be able to invite my roommates to a group so that we have the same view| Met |
+|As a roommate, I want to know which chores needs to be done.| Met |
+|As a user, I want to be able to track shared expenses and be reminded when I owe my roommates money.| Met (Shallow Trench) |
+|As a tenant, I want to make sure I keep track of my rent bills and pay regularly. |Defrerred |
+|As a college student, I want an app that allows me to have access to my roommates’ schedules so that I know when they are in class or busy.|Met |
+|As a new user, I want to be able to create an account so that my roommates can identify me. |Met |
+
+**Requirements Analysis Artifact**
+
+Interviews with Stakeholders: https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Stakeholders-&-Feasibility
+
+**3. Scope Adjustments**
+
+Over the course of creating Homebase, we tightened the scope and decided to not use the Google Calendar API as we thought the users may not want all of their events on the shared calendar. In exchange, we made the users be able to add recurring and one time events to the shared calendar. We also decided to not add a location feature to the app. On the shared calendar, it now will indicate if the roommate is home or away. 
+
+**4. Risks**
+
+https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Risk-Identification-and-Mitigation-Plans
+
+**5. Design**
+
+**Design Narrative**
+
+_New content – Provide a one-paragraph narrative to accompany your updated design diagram_
+
+
+
