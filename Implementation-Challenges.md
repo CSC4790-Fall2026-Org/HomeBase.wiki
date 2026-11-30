@@ -1,0 +1,1 @@
+One of our biggest challenges was trying to connect to the Google Calendar API. In the end, we were not able to get it to work and pivoted to make the shared calendar work without it. Another challenge was setting up Firestore and Firebase. Once we were able to get them connected, they worked well just took some time to get set up and working. 
