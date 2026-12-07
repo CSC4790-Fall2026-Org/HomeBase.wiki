@@ -110,9 +110,7 @@ _• Did you gain any new skills by using AI to construct your project_
 
 **9. Future Plans for the Project**
 
-_New content – Briefly indicate where you’d like to go next with the project. Will you continue it as a_
-_hobby project or possibly an independent study? Do you plan to release it to market? Would you_
-_permit current team members or future Senior Projects students to continue your project?_
+Future improvements to the app include adding more features to the shared calendar and implementing notifications to keep users updated. Additional features could also allow users to pay and manage shared expenses directly within the app. As of right now, we do not have plans to continue the project but in the future we may add to it and release it. 
 
 **10. Project Retrospective**
 _New content – Briefly summarize your team’s answers to the retrospective questions covered_
