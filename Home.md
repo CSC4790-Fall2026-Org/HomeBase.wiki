@@ -94,6 +94,6 @@ _during the last class._
 _project? What could be improved for a future project? What “lessons learned” will you carry_
 _forward with you from this experience?_
 
-**Curriculum:** _CSC 4700 and CSC 2053 were most useful for your senior project. 
+**Curriculum:** _CSC 4700 and CSC 2053 were most useful for our senior project. 
 
 **Advice:** Stay organized and up to date with all of the deadlines. Do not procrastinate coding; you never know what problems you run into. Best case you are ahead. Make sure you are comfortable with your team since communication and working as a team makes the project a lot more manageable. 
