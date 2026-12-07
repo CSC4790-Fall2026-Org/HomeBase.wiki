@@ -49,12 +49,7 @@ Over the course of creating Homebase, we tightened the scope and decided to not 
 
 **[Implementation Challenges](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Implementation-Challenges)**
 
-**Code Samples**
-
-_Link to two or more small code snippets for key aspects of your project. Ones that show how you_
-_resolved the challenges in 6.2 are particularly relevant. These may be sections of a file or a_
-_particular commit. You may also just copy in the code section (be sure to format it using the “triple_
-_backtick”). You may want to include examples from section 8.1 below, if relevant._
+**[Code Samples](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Code-Samples)**
 
 **User Interface**
 
