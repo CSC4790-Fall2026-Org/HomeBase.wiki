@@ -75,13 +75,9 @@ _backtick”). You may want to include examples from section 8.1 below, if relev
 Future improvements to the app include adding more features to the shared calendar and implementing notifications to keep users updated. Additional features could also allow users to pay and manage shared expenses directly within the app. As of right now, we do not have plans to continue the project but in the future we may add to it and release it. 
 
 **10. Project Retrospective**
-_New content – Briefly summarize your team’s answers to the retrospective questions covered_
-_during the last class._
 
-**Reflection:** _Looking back across all sprints this semester, what went well with your_
-_project? What could be improved for a future project? What “lessons learned” will you carry_
-_forward with you from this experience?_
+**Reflection:** Time management and building our app piece by piece went very well with our project. For improvements, if our projects had funding, it would be easier to use resources. We learned the importance of testing early and often. At each stage, we had dedicated tests and alpha testers. We all used the adjective useful to describe our projects which was definitely achieved by creating Homebase. We also learned the importance of GitHub organization and team collaboration. We updated our Kanban board regularly, constantly pushed and pulled our work, and constantly communicated and collaborated throughout the semester. 
 
-**Curriculum:** CSC 4700 and CSC 2053 were most useful for our senior project. 
+**Curriculum:** CSC 4700 and CSC 2053 were most useful for our senior project. Knowing how to operate in sprints and as a team in 4700 prepared us for this project. In 2053, working with different languages, learning how to create the UI, and using Expo Go were very useful for this course. While we did not integrate APIs or chatbots into our project, we recommend that being included in 4700 as several groups incorporated that into their projects.
 
-**Advice:** Stay organized and up to date with all of the deadlines. Do not procrastinate coding; you never know what problems you run into. Best case you are ahead. Make sure you are comfortable with your team since communication and working as a team makes the project a lot more manageable. 
+**Advice:** Stay organized and up to date with all of the deadlines. Do not procrastinate coding; you never know what problems you will run into. Make sure you are comfortable with your team since communication and working as a team makes the project a lot more manageable. 
