@@ -43,11 +43,7 @@ Over the course of creating Homebase, we tightened the scope and decided to not 
 
 **5. Design**
 
-**Design Narrative**
-
-_New content – Provide a one-paragraph narrative to accompany your updated design diagram_
-
-**[Design Diagram](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Marketecture)**
+**[Design Narrative and Diagram](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Marketecture)**
 
 **6. Implementation**
 
