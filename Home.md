@@ -1,4 +1,4 @@
-1. ****Final Artifact Links****
+****1. Final Artifact Links****
 
 ****Final Abstract with Project Title and Team Member Names****
 
@@ -33,9 +33,7 @@ HomeBase is an app designed for college roommates to simplify time management, o
 |As a college student, I want an app that allows me to have access to my roommates’ schedules so that I know when they are in class or busy.|Met |
 |As a new user, I want to be able to create an account so that my roommates can identify me. |Met |
 
-**Requirements Analysis Artifact**
-
-[Interviews with Stakeholders](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Stakeholders-&-Feasibility)
+**Requirements Analysis Artifact -** [Interviews with Stakeholders](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Stakeholders-&-Feasibility)
 
 **3. Scope Adjustments**
 
@@ -79,4 +77,55 @@ _backtick”). You may want to include examples from section 8.1 below, if relev
 **[Alpha Test Results](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Alpha-Testing)**
 
 **Known Issues**
-List any known issues (bugs) for the application by linking to the issue numbe
+
+_List any known issues (bugs) for the application by linking to the issue numbers_
+
+**8. AI Usage**
+
+_New content – Link to your AI Usage page. Update the content on that page to add two sections and_
+_to answer the following questions in a clear and detailed manner_
+
+**Project Functionality**
+
+_• How was AI used internally within your project to provide functionality, if at all? For_
+_example, your project might contain an AI chatbot, or might use AI to process information._
+_• Describe how your project integrates with AI from a technical perspective, such as how the_
+_AI is accessed. Indicate the files and line numbers where this occurs, such as the location_
+_of a prompt. Also include what kind of response the AI provides, such as JSON, text, a_
+_rating, etc._
+_• Indicate which models you used, whether they were free or paid, and whether you used an_
+_AI gateway like OpenRouter._
+
+**Software Engineering**
+
+_• How was AI used in the construction of your project over the semester? Be specific about_
+_what tasks it was used for, such as coding, testing, design, debugging, generating sample_
+_data, etc._
+_• Indicate which models you used, whether they were free or paid, and which IDE(s) were_
+_used._
+_• In what ways did AI usage help your project to be successful?_
+_• In what ways did AI usage hinder or impede progress on your project?_
+_• Did you experience any “deskilling” (loss of skills) in coding due to AI usage?_
+_• Did you gain any new skills by using AI to construct your project_
+
+**9. Future Plans for the Project**
+
+_New content – Briefly indicate where you’d like to go next with the project. Will you continue it as a_
+_hobby project or possibly an independent study? Do you plan to release it to market? Would you_
+_permit current team members or future Senior Projects students to continue your project?_
+
+**10. Project Retrospective**
+_New content – Briefly summarize your team’s answers to the retrospective questions covered_
+_during the last class._
+
+**Reflection:** _Looking back across all sprints this semester, what went well with your_
+_project? What could be improved for a future project? What “lessons learned” will you carry_
+_forward with you from this experience?_
+
+**Curriculum:** _Which topics and courses were most useful for your senior project? Are there_
+_any additional topics that you’d like to see included in CSC 4700 or other courses that would_
+_support Senior Projects well?_
+
+**Advice:** _In Fall 2026, a new cohort of seniors will begin work on their Senior Projects. What_
+_advice do you have for your fellow students to succeed with their senior projects?_
+_Note: Direct quotes will be shared anonymously with future senior projects classes_
