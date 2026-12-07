@@ -80,33 +80,7 @@ _backtick”). You may want to include examples from section 8.1 below, if relev
 
 _List any known issues (bugs) for the application by linking to the issue numbers_
 
-**8. AI Usage**
-
-_New content – Link to your AI Usage page. Update the content on that page to add two sections and_
-_to answer the following questions in a clear and detailed manner_
-
-**Project Functionality**
-
-_• How was AI used internally within your project to provide functionality, if at all? For_
-_example, your project might contain an AI chatbot, or might use AI to process information._
-_• Describe how your project integrates with AI from a technical perspective, such as how the_
-_AI is accessed. Indicate the files and line numbers where this occurs, such as the location_
-_of a prompt. Also include what kind of response the AI provides, such as JSON, text, a_
-_rating, etc._
-_• Indicate which models you used, whether they were free or paid, and whether you used an_
-_AI gateway like OpenRouter._
-
-**Software Engineering**
-
-_• How was AI used in the construction of your project over the semester? Be specific about_
-_what tasks it was used for, such as coding, testing, design, debugging, generating sample_
-_data, etc._
-_• Indicate which models you used, whether they were free or paid, and which IDE(s) were_
-_used._
-_• In what ways did AI usage help your project to be successful?_
-_• In what ways did AI usage hinder or impede progress on your project?_
-_• Did you experience any “deskilling” (loss of skills) in coding due to AI usage?_
-_• Did you gain any new skills by using AI to construct your project_
+**8. [AI Usage](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/AI-Usage-Policy)**
 
 **9. Future Plans for the Project**
 
