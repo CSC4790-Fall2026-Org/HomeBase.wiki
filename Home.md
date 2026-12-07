@@ -68,7 +68,11 @@ _backtick”). You may want to include examples from section 8.1 below, if relev
 
 **Known Issues**
 
-_List any known issues (bugs) for the application by linking to the issue numbers_
+**[82](https://github.com/CSC4790-Fall2026-Org/HomeBase/issues/82)**
+
+**[85](https://github.com/CSC4790-Fall2026-Org/HomeBase/issues/85)**
+
+**[109](https://github.com/CSC4790-Fall2026-Org/HomeBase/issues/109)**
 
 **8. [AI Usage](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/AI-Usage-Policy)**
 
