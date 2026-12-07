@@ -47,11 +47,7 @@ Over the course of creating Homebase, we tightened the scope and decided to not 
 
 **[Development Environment](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Tech-Stack-&-Documentation)**
 
-**Implementation Challenges**
-
-_New content – Briefly explain any obstacles you encountered during implementation and how you_
-_resolved them. Several teams already documented these to some degree; if so, link to the wiki_
-_entry or issue._
+**[Implementation Challenges](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Implementation-Challenges)**
 
 **Code Samples**
 
