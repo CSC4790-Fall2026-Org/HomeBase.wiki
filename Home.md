@@ -19,6 +19,7 @@ HomeBase is an app designed for college roommates to simplify time management, o
 **Key User Stories**
 
 |User Stories | Status  |
+| ------------- | ------------- |
 |As a roommate, I want to be able to see when my roommates will be in and out of the home| Met (Shallow Trench)  |
 |As a Homebase user, I want the app to have a simple layout, so that I can easily manage the app.| Met |
 |As a user, I want to be able to invite my roommates to a group so that we have the same view| Met |
