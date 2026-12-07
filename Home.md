@@ -1,4 +1,6 @@
-**Final Abstract with Project Title and Team Member Names**
+1. ****Final Artifact Links****
+
+****Final Abstract with Project Title and Team Member Names****
 
 Team: HomeBase
 
@@ -13,6 +15,8 @@ HomeBase is an app designed for college roommates to simplify time management, o
 **[Project Management](https://github.com/orgs/CSC4790-Fall2026-Org/projects/3 )**
 
 **[Final Demo Video](https://villanova-my.sharepoint.com/:v:/g/personal/sketchen_villanova_edu/IQCd5rUug2isRITwRfdOJAnKATQCytcvfcB6dvr0vM0GI6c?e=s0HpqY)**
+
+
 
 **2. Requirements**
 
@@ -35,7 +39,7 @@ HomeBase is an app designed for college roommates to simplify time management, o
 
 **3. Scope Adjustments**
 
-Over the course of creating Homebase, we tightened the scope and decided to not use the Google Calendar API as we thought the users may not want all of their events on the shared calendar. In exchange, we made the users be able to add recurring and one time events to the shared calendar. We also decided to not add a location feature to the app. On the shared calendar, it now will indicate if the roommate is home or away. 
+Over the course of creating Homebase, we tightened the scope and decided to not use the Google Calendar API as we thought the users may not want all of their events on the shared calendar. In exchange, we allowed users to add recurring and one-time events to the shared calendar with the option to make the events public or private. We also decided not to add a location feature to the app, but rather have the shared calendar indicate if the roommate is home or away, depending on the events and locations that they input. 
 
 **4. [Risks](https://github.com/CSC4790-Fall2026-Org/HomeBase/wiki/Risk-Identification-and-Mitigation-Plans)**
 
