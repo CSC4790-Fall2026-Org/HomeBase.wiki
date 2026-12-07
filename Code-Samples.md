@@ -44,3 +44,38 @@ const visibleEvents = useMemo(
   [events, user?.uid]
 );
 ```
+### Code Snippet #3: Assigning Tasks to House Members
+
+```tsx
+{members.map((member) => (
+  <TouchableOpacity
+    key={member.id}
+    style={[
+      styles.assignOption,
+      assignedTo === (member.userId || member.id) &&
+        styles.assignOptionSelected,
+    ]}
+    onPress={() => {
+      setAssignedTo(member.userId || member.id);
+      setAssignedToName(
+        member.name ||
+          member.email ||
+          "House member"
+      );
+    }}
+    activeOpacity={0.7}
+  >
+    <Text
+      style={[
+        styles.assignText,
+        assignedTo === (member.userId || member.id) &&
+          styles.assignTextSelected,
+      ]}
+    >
+      {member.name ||
+        member.email ||
+        "House member"}
+    </Text>
+  </TouchableOpacity>
+))}
+```
