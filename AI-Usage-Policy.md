@@ -1,3 +1,2 @@
-- Using AI Chatbots to help code and debug our code while making the app
-- Using AI Chatbots to help justify our ideas and answer any questions we have about our tech stack, diagrams, and overall project
-- Not using AI to write wiki posts and issues in the Kanban board
+Homebase does not contain an AI to provide functionality to our app. 
+Throughout the semester, AI was used as a resource to assist with the development of HomeBase. We primarily used Claude and ChatGPT to help with coding, debugging, troubleshooting errors, and understanding unfamiliar concepts. It was also helpful when working with Firebase, Firestore, React Native, and Expo. We used AI to suggest solutions to technical issues and help improve existing functionality. AI was also used to brainstorm ideas and identify potential improvements to the app.
